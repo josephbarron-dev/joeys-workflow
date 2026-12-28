@@ -6,6 +6,8 @@ How I work best with Claude Code, small enough to be read every time. It comes f
 |---|---|
 | `claude/CLAUDE.md` | How I work. Goes in `~/.claude`, so every chat reads it. |
 | `claude/agents/reviewer.md` | A second pair of eyes for big plans and big changes. |
+| `templates/playbook.md` | One per project: where everything is, and how to run, change and ship it. |
+| `templates/toolbox.md` | One per device: the tools in use, and the check before adding one. |
 | `PART-2.md` | Sets up a work device: connectors, permissions and work specifics. |
 
 **To use it:** get this folder onto the device and follow `PART-2.md`.

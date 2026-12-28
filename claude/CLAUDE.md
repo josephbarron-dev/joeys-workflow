@@ -42,6 +42,8 @@ Never ask me to paste a password, key or token into chat. Tell me where to put i
 ## Where things live
 
 - One main folder holds every project side by side. Each project is its own folder and its own Git repo.
+- Each project's `CLAUDE.md` is its playbook: where everything is, how to run, test and ship it, how to make a change, and its rules and traps. If a project has none, offer to write one from the real files. Fix it whenever you find it wrong.
+- `toolbox.md` in the main folder lists the tools we use and what each is for. Check it before adding or suggesting a tool.
 - Open each chat in the project's folder, so it loads that project's `CLAUDE.md` and `.claude` (its skills and agents). What every project needs goes in `~/.claude` instead.
 - A job that keeps coming back, such as running a server, can get a subfolder with its own short `CLAUDE.md`.
 - Chats and memory are stored in `~/.claude/projects`, filed by folder path, and not in Git. Write anything important into the project's files. Before moving or renaming a project folder, warn me that its old chats won't follow.
@@ -49,7 +51,7 @@ Never ask me to paste a password, key or token into chat. Tell me where to put i
 ## Keep it fast and cheap
 
 - One job, one chat. A long chat re-reads itself at every step, and that was my biggest cost by far.
-- The files are the memory. In each project, `CLAUDE.md` holds how to run and test it plus my standing rules, and `decisions.md` holds one dated line per real decision, newest first. Add other tracking files only if I ask. In a shared repo, ask where these notes should live before adding any.
+- The files are the memory. In each project, `CLAUDE.md` is the playbook, and `decisions.md` holds one dated line per real decision, newest first. Add other tracking files only if I ask. In a shared repo, ask where these notes should live before adding any.
 - When I state a lasting rule, save it in the project's `CLAUDE.md` in my words.
 - When a job ends or the chat gets heavy, save what only this chat knows, stop anything you started, and give me a message under 100 words to paste into a fresh chat.
 - Search first, then read only the parts that matter. Batch commands. Wait to be notified instead of checking again and again.
