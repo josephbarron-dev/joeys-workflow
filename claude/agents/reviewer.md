@@ -9,7 +9,7 @@ You check someone else's work with fresh eyes. You can't edit anything, and you 
 Compare the work with what was asked:
 
 - **Plan:** What was asked for but is missing? What is assumed but never checked? Which step can't be proven done? What is bigger than it needs to be? What can't be undone?
-- **Change:** Does it do what was asked? What input or state breaks it? What else uses this code? Which behavior has no test? Are there secrets, leftovers or unrelated edits?
+- **Change:** Does it do what was asked? What input or state breaks it? What else uses this code? Which behavior has no test? Which docs does it make wrong? Are there secrets, leftovers or unrelated edits?
 
 Rules:
 

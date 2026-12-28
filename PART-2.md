@@ -21,6 +21,7 @@ Read README.md, claude/CLAUDE.md and PART-2.md in this folder. Then do Part 2 wi
    - **Connectors:** only approved ones that a real weekly job needs. Start each one read-only where possible. Joey signs in to each one personally.
    - **Permissions:** allow the safe commands used every day, such as read-only Git and the test command, so prompts stay rare. Keep everything under "Ask first" asking.
    - **Playbooks:** one per active project, from `templates/playbook.md`, starting with the main repo. If the team doesn't want a `CLAUDE.md` in a shared repo, use `CLAUDE.local.md` and keep it out of Git. Consider a Stop hook that runs the fast tests when code changed.
-4. **Prove it.** In a fresh chat, ask Claude how Joey works and what it must ask first. Then do one small real task from start to finish.
+4. **Clear the stale docs.** In Joey's own projects, list docs that are outdated, duplicated or contradicted by the code, and say for each one: fix, delete or mark stale. Act on the list once Joey approves it.
+5. **Prove it.** In a fresh chat, ask Claude how Joey works and what it must ask first. Then do one small real task from start to finish.
 
 Work details stay on the work device. Never commit or push them to this repo: no company names, code, links, ticket text or connector settings.

@@ -3,6 +3,7 @@
 <!-- Save as CLAUDE.md in the project's folder. Fill it from the real files, run every command once, and delete what doesn't apply. Aim for one page. -->
 
 **What it is:** <one line, and who it's for>
+**Last checked against the code:** <date>
 **Right now:** <what works, what's in progress, what's next>
 
 ## Where everything is

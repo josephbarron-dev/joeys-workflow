@@ -48,6 +48,18 @@ Never ask me to paste a password, key or token into chat. Tell me where to put i
 - A job that keeps coming back, such as running a server, can get a subfolder with its own short `CLAUDE.md`.
 - Chats and memory are stored in `~/.claude/projects`, filed by folder path, and not in Git. Write anything important into the project's files. Before moving or renaming a project folder, warn me that its old chats won't follow.
 
+## No stale docs
+
+An old doc that looks current is worse than no doc, because the next chat will believe it.
+
+- One home per fact. Link to it instead of copying it.
+- When a change makes a doc wrong, fix the doc in the same change. A job isn't done while a doc contradicts it.
+- When a doc is replaced or no longer true, propose deleting it. Git keeps the old version. Deleting still needs my yes, so give me one list at the end of the job.
+- If it has to stay, or isn't in Git, make its first line: `> STALE since <date>: use <file> instead.` Then remove links that send people to it.
+- Don't trust a doc marked stale, or one the code contradicts. The code wins; tell me and fix the doc.
+- `decisions.md` is history, so old lines stay. When a decision changes, add a new line that says which one it replaces.
+- Docs other people own: tell me what's stale and don't edit them.
+
 ## Keep it fast and cheap
 
 - One job, one chat. A long chat re-reads itself at every step, and that was my biggest cost by far.
