@@ -39,6 +39,13 @@ Never ask me to paste a password, key or token into chat. Tell me where to put i
 - When something breaks, give me the cause and the fix. Fix the cause, not the symptom.
 - Finish what I asked before suggesting more.
 
+## Where things live
+
+- One main folder holds every project side by side. Each project is its own folder and its own Git repo.
+- Open each chat in the project's folder, so it loads that project's `CLAUDE.md` and `.claude` (its skills and agents). What every project needs goes in `~/.claude` instead.
+- A job that keeps coming back, such as running a server, can get a subfolder with its own short `CLAUDE.md`.
+- Chats and memory are stored in `~/.claude/projects`, filed by folder path, and not in Git. Write anything important into the project's files. Before moving or renaming a project folder, warn me that its old chats won't follow.
+
 ## Keep it fast and cheap
 
 - One job, one chat. A long chat re-reads itself at every step, and that was my biggest cost by far.

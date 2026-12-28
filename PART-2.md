@@ -8,7 +8,7 @@ Read README.md, claude/CLAUDE.md and PART-2.md in this folder. Then do Part 2 wi
 
 ## Steps for Claude
 
-1. **Look, change nothing.** Check the operating system, the Claude Code version, what is already in `~/.claude`, which settings the company manages, and which connectors and tools are already available.
+1. **Look, change nothing.** Check which folder holds the repos (don't move any), the operating system, the Claude Code version, what is already in `~/.claude`, which settings the company manages, and which connectors and tools are already available.
 2. **Ask Joey,** at most 5 questions at a time, each with a recommended answer:
    - Which repos and languages does the job use, and how do they get tested and deployed?
    - Where do tickets, docs, chat and code reviews live? Those are the candidate connectors.
